@@ -43,6 +43,7 @@ Automated tests cover invalid input and unknown routes. Check these by hand with
 - No login: anyone who can reach the API can read and change the data
 - No pagination; search runs in the browser
 - The dev proxy is set up for local use; there is no production deployment setup
+- The server does not report an error if its port is already in use
 
 ## Screenshots
 ![Dashboard](screenshots/dashboard.png)
