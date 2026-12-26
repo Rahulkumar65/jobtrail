@@ -36,7 +36,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .trail li { position: relative; text-align: center; padding-top: 22px; text-transform: capitalize; color: #5b6580; }
 .trail li::before { content: ''; position: absolute; top: 6px; right: 50%; width: 100%; height: 4px; background: var(--line); }
 .trail li:first-child::before { display: none; }
-.trail li::after { content: ''; position: absolute; top: 0; left: calc(50% - 8px); width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 4px solid var(--line); }
+.trail li::after { z-index: 1; content: ''; position: absolute; top: 0; left: calc(50% - 8px); width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 4px solid var(--line); }
 .trail .reached { color: var(--ink); font-weight: 600; }
 .trail .reached::before { background: var(--blue); }
 .trail .reached::after { border-color: var(--blue); }
@@ -48,3 +48,5 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 [role="alert"] { background: #fdeceb; padding: 12px; border-radius: 8px; margin-bottom: 12px; }
 @media (max-width: 800px) { main { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 480px) { .card { grid-template-columns: auto minmax(0, 1fr); } .date { grid-column: 1 / -1; } }
+
+.char-counter { font-size: 0.8rem; color: #666; margin-top: -4px; }

@@ -45,13 +45,24 @@ Automated tests cover invalid input and unknown routes. Check these by hand with
 - The dev proxy is set up for local use; there is no production deployment setup
 
 ## Screenshots
-_TODO: add screenshots of the list, a due follow-up and an error message._
+![Dashboard](screenshots/dashboard.png)
+
 
 ## AI development experience
-I used Claude to generate the initial code.
+Claude generated the initial code and UI design, and helped with setup and debugging.
+I then used Code0 (CodeZero) with a free OpenRouter model for these tasks.
 
-_TODO: record 3–5 real Code0 sessions._
+### 1. Understanding the request flow
+- **How Code0 helped:** Traced a POST request from the form to the Mongoose model.
+- **What I verified:** pick() only filters fields; Mongoose does the validation. Code0 left out the Vite proxy.
+- **Outcome:** I understand the full request flow.
 
-| Task | How Code0 helped | What I verified | Outcome |
-|---|---|---|---|
-| | | | |
+### 2. Notes character counter
+- **How Code0 helped:** Added a "x / 500 characters" counter.
+- **What I verified:** Its first edit had a syntax error and it rewrote the file. I checked the diff and tested it.
+- **Outcome:** The counter updates while typing and resets after adding.
+
+### 3. Validation review
+- **How Code0 helped:** Suggested minimum length, format and date range checks.
+- **What I verified:** Its whitespace claim was wrong. With Claude's help, I found that status accepted null.
+- **Outcome:** I made status required and confirmed the API rejects null.

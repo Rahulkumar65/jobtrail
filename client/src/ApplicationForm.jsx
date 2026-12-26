@@ -33,6 +33,8 @@ export default function ApplicationForm({ initial, onSave, onCancel }) {
       <label>Role<input {...bind('role')} required maxLength={80} placeholder="e.g. MERN Developer" /></label>
       <label>Follow up on<input type="date" {...bind('followUpDate')} /></label>
       <label>Notes<textarea rows="3" {...bind('notes')} maxLength={500} placeholder="Referral, contact, next step" /></label>
+
+      <div className="char-counter">{form.notes.length} / 500 characters</div>
       <button className="primary" disabled={saving}>
         {saving ? 'Saving…' : initial ? 'Save changes' : 'Add application'}
       </button>
